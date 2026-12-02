@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#000000</color>
+    <color name="muted">#555555</color>
+    <color name="line">#CCCCCC</color>
+    <color name="soft">#F0F0F0</color>
+    <color name="danger">#B00020</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="launcher_bg">#111111</color>
+</resources>

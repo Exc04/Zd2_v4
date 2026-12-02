@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Органайзер</string>
+
+    <string name="hint_name">Имя</string>
+    <string name="hint_password">Пароль</string>
+    <string name="action_login">Войти</string>
+    <string name="action_start">Начать</string>
+    <string name="error_name">Введите имя</string>
+    <string name="error_password">Введите пароль</string>
+    <string name="error_credentials">Неверное имя или пароль</string>
+
+    <string name="menu_tasks">Мои задачи</string>
+    <string name="menu_add">Добавить задачу</string>
+    <string name="menu_holiday">Ближайший праздник</string>
+    <string name="menu_logout_action">Выйти</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="holiday_loading">Загрузка…</string>
+    <string name="holiday_error">Не удалось загрузить праздники. Проверьте интернет.</string>
+
+    <string name="tasks_title">Задачи</string>
+    <string name="tasks_empty">Задач нет</string>
+    <string name="delete_task">Удалить задачу</string>
+    <string name="action_delete">Удалить</string>
+    <string name="task_deleted">Задача удалена</string>
+    <string name="action_add">Добавить</string>
+
+    <string name="add_task_title">Новая задача</string>
+    <string name="hint_task_title">Название</string>
+    <string name="hint_task_note">Описание</string>
+    <string name="hint_date">Дата</string>
+    <string name="action_save">Сохранить</string>
+    <string name="error_task_title">Введите название задачи</string>
+    <string name="error_save">Не удалось сохранить задачу</string>
+    <string name="task_added">Задача добавлена</string>
+
+    <string name="navigate_back">Назад</string>
+</resources>
